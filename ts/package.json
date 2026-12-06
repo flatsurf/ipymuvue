@@ -67,5 +67,6 @@
       "vue": false,
       "vue3-sfc-loader": false
     }
-  }
+  },
+  "packageManager": "yarn@3.5.0"
 }
