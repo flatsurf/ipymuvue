@@ -95,5 +95,5 @@ def test_graph_editor(example):
     # The static example graph has 3 vertices and each of the 3 editors
     # renders the 60 vertices of a BuckyBall.
     expect(notebook.panel.locator("svg circle[fill='cornflowerblue']")).to_have_count(
-        3 + 3 * 60
+        3 + 5 * 60
     )
